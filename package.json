@@ -1,0 +1,12 @@
+{
+  "name": "admin-toolkit-template",
+  "version": "1.0.0",
+  "description": "Admin Toolkit - Modern Admin Dashboard Template",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["admin", "dashboard", "template"],
+  "author": "",
+  "license": "MIT"
+}
