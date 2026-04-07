@@ -1,9 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  
-<!-- Mirrored from www.getadmintoolkit.com/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:51 GMT -->
-<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<head>
+  <!-- Mirrored from www.getadmintoolkit.com/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:51 GMT -->
+  <!-- Added by HTTrack --><meta
+    http-equiv="content-type"
+    content="text/html;charset=utf-8"
+  /><!-- /Added by HTTrack -->
+  <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,36 +21,46 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&amp;display=swap"
       rel="stylesheet"
     />
-    
+
     <script>
       if (
-        localStorage.getItem('theme') === 'dark' ||
-        (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
       ) {
-        document.documentElement.classList.add('dark');
+        document.documentElement.classList.add("dark");
       } else {
-        document.documentElement.classList.remove('dark');
+        document.documentElement.classList.remove("dark");
       }
     </script>
-    
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/app.css">
-    
+    <link rel="stylesheet" href="css/app.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/custom.css" />
+
     <!-- Feather Icons -->
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
-    
+
     <!-- Popper.js (required for Tippy.js) -->
     <script src="https://unpkg.com/@popperjs/core@2"></script>
-    
+
     <!-- Tippy.js for tooltips -->
     <script src="https://unpkg.com/tippy.js@6"></script>
-    
+
     <!-- ApexCharts -->
     <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
-    
+
     <!-- Initialization Script -->
     <script src="js/init.js"></script>
   </head>
@@ -66,11 +78,15 @@
 
             <div class="sidebar-logo-text">
               <h1 class="flex text-xl">
-                <span class="font-bold text-slate-800 dark:text-slate-200"> Admin </span>
+                <span class="font-bold text-slate-800 dark:text-slate-200">
+                  Admin
+                </span>
                 <span class="font-semibold text-primary-500">Toolkit</span>
               </h1>
 
-              <p class="whitespace-nowrap text-xs text-slate-400">Simple &amp; Customizable</p>
+              <p class="whitespace-nowrap text-xs text-slate-400">
+                Simple &amp; Customizable
+              </p>
             </div>
           </div>
         </a>
@@ -91,10 +107,14 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="index.html" class="sidebar-submenu-item active">Analytics</a>
+                <a href="index.html" class="sidebar-submenu-item active"
+                  >Analytics</a
+                >
               </li>
               <li>
-                <a href="ecommerce.html" class="sidebar-submenu-item">Ecommerce</a>
+                <a href="ecommerce.html" class="sidebar-submenu-item"
+                  >Ecommerce</a
+                >
               </li>
             </ul>
           </li>
@@ -141,11 +161,15 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="invoice-create.html" class="sidebar-submenu-item"> Create </a>
+                <a href="invoice-create.html" class="sidebar-submenu-item">
+                  Create
+                </a>
               </li>
 
               <li>
-                <a href="invoice-details.html" class="sidebar-submenu-item"> Details </a>
+                <a href="invoice-details.html" class="sidebar-submenu-item">
+                  Details
+                </a>
               </li>
             </ul>
           </li>
@@ -162,20 +186,30 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="product-list.html" class="sidebar-submenu-item"> Product List </a>
+                <a href="product-list.html" class="sidebar-submenu-item">
+                  Product List
+                </a>
               </li>
 
               <li>
-                <a href="product-edit.html" class="sidebar-submenu-item"> Product Edit </a>
+                <a href="product-edit.html" class="sidebar-submenu-item">
+                  Product Edit
+                </a>
               </li>
               <li>
-                <a href="order-list.html" class="sidebar-submenu-item"> Order List </a>
+                <a href="order-list.html" class="sidebar-submenu-item">
+                  Order List
+                </a>
               </li>
               <li>
-                <a href="order-details.html" class="sidebar-submenu-item"> Order Details </a>
+                <a href="order-details.html" class="sidebar-submenu-item">
+                  Order Details
+                </a>
               </li>
               <li>
-                <a href="customer-list.html" class="sidebar-submenu-item"> Customer List </a>
+                <a href="customer-list.html" class="sidebar-submenu-item">
+                  Customer List
+                </a>
               </li>
             </ul>
           </li>
@@ -195,7 +229,9 @@
                 <a href="user-list.html" class="sidebar-submenu-item">List</a>
               </li>
               <li>
-                <a href="profile.html" class="sidebar-submenu-item"> Profile </a>
+                <a href="profile.html" class="sidebar-submenu-item">
+                  Profile
+                </a>
               </li>
             </ul>
           </li>
@@ -214,7 +250,9 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="accordion.html" class="sidebar-submenu-item"> Accordion </a>
+                <a href="accordion.html" class="sidebar-submenu-item">
+                  Accordion
+                </a>
               </li>
               <li>
                 <a href="alert.html" class="sidebar-submenu-item">Alert</a>
@@ -232,33 +270,47 @@
                 <a href="card.html" class="sidebar-submenu-item">Card</a>
               </li>
               <li>
-                <a href="carousel.html" class="sidebar-submenu-item"> Carousel </a>
+                <a href="carousel.html" class="sidebar-submenu-item">
+                  Carousel
+                </a>
               </li>
 
               <li>
                 <a href="drawer.html" class="sidebar-submenu-item">Drawer</a>
               </li>
               <li>
-                <a href="dropdown.html" class="sidebar-submenu-item"> Dropdown </a>
+                <a href="dropdown.html" class="sidebar-submenu-item">
+                  Dropdown
+                </a>
               </li>
               <li>
-                <a href="list-group.html" class="sidebar-submenu-item"> List Group </a>
+                <a href="list-group.html" class="sidebar-submenu-item">
+                  List Group
+                </a>
               </li>
               <li>
                 <a href="modal.html" class="sidebar-submenu-item">Modal</a>
               </li>
               <li>
-                <a href="pagination.html" class="sidebar-submenu-item"> Pagination </a>
+                <a href="pagination.html" class="sidebar-submenu-item">
+                  Pagination
+                </a>
               </li>
               <li>
-                <a href="progress-bar.html" class="sidebar-submenu-item"> Progress </a>
+                <a href="progress-bar.html" class="sidebar-submenu-item">
+                  Progress
+                </a>
               </li>
 
               <li>
-                <a href="skeleton.html" class="sidebar-submenu-item"> Skeleton </a>
+                <a href="skeleton.html" class="sidebar-submenu-item">
+                  Skeleton
+                </a>
               </li>
               <li>
-                <a href="spinner.html" class="sidebar-submenu-item"> Spinner </a>
+                <a href="spinner.html" class="sidebar-submenu-item">
+                  Spinner
+                </a>
               </li>
               <li>
                 <a href="tabs.html" class="sidebar-submenu-item">Tab</a>
@@ -267,7 +319,9 @@
                 <a href="toast.html" class="sidebar-submenu-item">Toast</a>
               </li>
               <li>
-                <a href="tooltip.html" class="sidebar-submenu-item"> Tooltip </a>
+                <a href="tooltip.html" class="sidebar-submenu-item">
+                  Tooltip
+                </a>
               </li>
             </ul>
           </li>
@@ -287,13 +341,19 @@
                 <a href="input.html" class="sidebar-submenu-item">Input</a>
               </li>
               <li>
-                <a href="input-group.html" class="sidebar-submenu-item"> Input Group </a>
+                <a href="input-group.html" class="sidebar-submenu-item">
+                  Input Group
+                </a>
               </li>
               <li>
-                <a href="textarea.html" class="sidebar-submenu-item"> Textarea </a>
+                <a href="textarea.html" class="sidebar-submenu-item">
+                  Textarea
+                </a>
               </li>
               <li>
-                <a href="checkbox.html" class="sidebar-submenu-item"> Checkbox </a>
+                <a href="checkbox.html" class="sidebar-submenu-item">
+                  Checkbox
+                </a>
               </li>
               <li>
                 <a href="radio.html" class="sidebar-submenu-item">Radio</a>
@@ -306,19 +366,27 @@
               </li>
 
               <li>
-                <a href="datepicker.html" class="sidebar-submenu-item"> Datepicker </a>
+                <a href="datepicker.html" class="sidebar-submenu-item">
+                  Datepicker
+                </a>
               </li>
               <li>
                 <a href="editor.html" class="sidebar-submenu-item">Editor</a>
               </li>
               <li>
-                <a href="uploader.html" class="sidebar-submenu-item"> Uploader </a>
+                <a href="uploader.html" class="sidebar-submenu-item">
+                  Uploader
+                </a>
               </li>
               <li>
-                <a href="form-layout.html" class="sidebar-submenu-item">Layout</a>
+                <a href="form-layout.html" class="sidebar-submenu-item"
+                  >Layout</a
+                >
               </li>
               <li>
-                <a href="form-validation.html" class="sidebar-submenu-item"> Validation </a>
+                <a href="form-validation.html" class="sidebar-submenu-item">
+                  Validation
+                </a>
               </li>
             </ul>
           </li>
@@ -335,10 +403,14 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="basic-table.html" class="sidebar-submenu-item"> Basic Table </a>
+                <a href="basic-table.html" class="sidebar-submenu-item">
+                  Basic Table
+                </a>
               </li>
               <li>
-                <a href="data-table.html" class="sidebar-submenu-item"> Data Table </a>
+                <a href="data-table.html" class="sidebar-submenu-item">
+                  Data Table
+                </a>
               </li>
             </ul>
           </li>
@@ -387,13 +459,19 @@
                 <a href="login.html" class="sidebar-submenu-item">Login</a>
               </li>
               <li>
-                <a href="register.html" class="sidebar-submenu-item"> Register </a>
+                <a href="register.html" class="sidebar-submenu-item">
+                  Register
+                </a>
               </li>
               <li>
-                <a href="recover-password.html" class="sidebar-submenu-item"> Forgot Password </a>
+                <a href="recover-password.html" class="sidebar-submenu-item">
+                  Forgot Password
+                </a>
               </li>
               <li>
-                <a href="reset-password.html" class="sidebar-submenu-item"> Reset Password </a>
+                <a href="reset-password.html" class="sidebar-submenu-item">
+                  Reset Password
+                </a>
               </li>
             </ul>
           </li>
@@ -410,22 +488,34 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="starter.html" class="sidebar-submenu-item"> Starter Page </a>
+                <a href="starter.html" class="sidebar-submenu-item">
+                  Starter Page
+                </a>
               </li>
               <li>
-                <a href="comming-soon.html" class="sidebar-submenu-item"> Coming Soon </a>
+                <a href="comming-soon.html" class="sidebar-submenu-item">
+                  Coming Soon
+                </a>
               </li>
               <li>
-                <a href="maintenance.html" class="sidebar-submenu-item"> Maintenance </a>
+                <a href="maintenance.html" class="sidebar-submenu-item">
+                  Maintenance
+                </a>
               </li>
               <li>
-                <a href="404-error.html" class="sidebar-submenu-item"> Error 404 </a>
+                <a href="404-error.html" class="sidebar-submenu-item">
+                  Error 404
+                </a>
               </li>
               <li>
-                <a href="500-error.html" class="sidebar-submenu-item"> Error 500 </a>
+                <a href="500-error.html" class="sidebar-submenu-item">
+                  Error 500
+                </a>
               </li>
               <li>
-                <a href="not-authorized.html" class="sidebar-submenu-item"> Not Authorized </a>
+                <a href="not-authorized.html" class="sidebar-submenu-item">
+                  Not Authorized
+                </a>
               </li>
             </ul>
           </li>
@@ -480,7 +570,12 @@
                 data-trigger="search-modal"
                 class="group hidden h-10 w-72 items-center overflow-hidden rounded-primary bg-slate-100 px-3 shadow-sm dark:border-transparent dark:bg-slate-700 sm:flex"
               >
-                <i class="text-slate-400" width="1em" height="1em" data-feather="search"></i>
+                <i
+                  class="text-slate-400"
+                  width="1em"
+                  height="1em"
+                  data-feather="search"
+                ></i>
                 <span class="ml-2 text-sm text-slate-400">Search</span>
               </button>
               <!-- Searchbar Ends -->
@@ -497,7 +592,9 @@
                     class="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-700 focus:text-slate-700 dark:text-slate-400 dark:hover:text-slate-300 dark:focus:text-slate-300"
                   >
                     <span class="fi fi-gb"></span>
-                    <span class="hidden font-medium md:inline-block">English</span>
+                    <span class="hidden font-medium md:inline-block"
+                      >English</span
+                    >
                     <span class="inline-block font-medium md:hidden">EN</span>
                   </button>
                 </div>
@@ -546,33 +643,59 @@
               <!-- Language Dropdown Ends -->
 
               <!-- Dark Mood Toggle Starts -->
-              <div class="dropdown" data-strategy="absolute" id="theme-switcher-dropdown">
+              <div
+                class="dropdown"
+                data-strategy="absolute"
+                id="theme-switcher-dropdown"
+              >
                 <button
                   class="dropdown-toggle px-3 text-slate-500 hover:text-slate-700 focus:text-primary-500 dark:text-slate-400 dark:hover:text-slate-300 dark:focus:text-primary-500"
                   type="button"
                 >
-                  <i class="hidden dark:block" width="24" height="24" data-feather="moon"></i>
-                  <i class="block dark:hidden" width="24" height="24" data-feather="sun"></i>
+                  <i
+                    class="hidden dark:block"
+                    width="24"
+                    height="24"
+                    data-feather="moon"
+                  ></i>
+                  <i
+                    class="block dark:hidden"
+                    width="24"
+                    height="24"
+                    data-feather="sun"
+                  ></i>
                 </button>
 
                 <div class="dropdown-content mt-3 w-36">
                   <ul class="dropdown-list">
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="light">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="light"
+                      >
                         <i width="16" height="16" data-feather="sun"></i>
                         <span>Light</span>
                       </button>
                     </li>
 
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="dark">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="dark"
+                      >
                         <i width="16" height="16" data-feather="moon"></i>
                         <span>Dark</span>
                       </button>
                     </li>
 
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="system">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="system"
+                      >
                         <i width="16" height="16" data-feather="monitor"></i>
                         <span>System</span>
                       </button>
@@ -597,10 +720,16 @@
                   </button>
                 </div>
 
-                <div class="dropdown-content mt-3 w-[17.5rem] divide-y dark:divide-slate-700 sm:w-80">
+                <div
+                  class="dropdown-content mt-3 w-[17.5rem] divide-y dark:divide-slate-700 sm:w-80"
+                >
                   <div class="flex items-center justify-between px-4 py-4">
-                    <h6 class="text-slate-800 dark:text-slate-300">Notifications</h6>
-                    <button class="text-xs font-medium text-slate-600 hover:text-primary-500 dark:text-slate-300">
+                    <h6 class="text-slate-800 dark:text-slate-300">
+                      Notifications
+                    </h6>
+                    <button
+                      class="text-xs font-medium text-slate-600 hover:text-primary-500 dark:text-slate-300"
+                    >
                       Clear All
                     </button>
                   </div>
@@ -613,14 +742,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-500"
                         >
-                          <i data-feather="alert-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="alert-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">New order received</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been placed</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            New order received
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been placed
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>2 min ago</span>
                           </p>
                         </div>
@@ -632,14 +775,26 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100 text-yellow-500"
                         >
-                          <i data-feather="alert-triangle" width="20" height="20"></i>
+                          <i
+                            data-feather="alert-triangle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
                           <h6 class="text-sm font-normal">High CPU usage</h6>
-                          <p class="text-xs text-slate-400">CPU usage is at 92%</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <p class="text-xs text-slate-400">
+                            CPU usage is at 92%
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>5 min ago</span>
                           </p>
                         </div>
@@ -651,14 +806,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-500"
                         >
-                          <i data-feather="check-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="check-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Your order has been shipped</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been shipped</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Your order has been shipped
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been shipped
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>10 min ago</span>
                           </p>
                         </div>
@@ -674,10 +843,20 @@
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Something went wrong</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been placed</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Something went wrong
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been placed
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>1 hour ago</span>
                           </p>
                         </div>
@@ -689,14 +868,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-500"
                         >
-                          <i data-feather="check-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="check-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Your order has been shipped</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been shipped</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Your order has been shipped
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been shipped
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>10 min ago</span>
                           </p>
                         </div>
@@ -705,9 +898,16 @@
                   </div>
 
                   <div class="px-4 py-2">
-                    <button class="btn btn-primary-plain btn-sm w-full" type="button">
+                    <button
+                      class="btn btn-primary-plain btn-sm w-full"
+                      type="button"
+                    >
                       <span>View More</span>
-                      <i data-feather="arrow-right" width="1rem" height="1rem"></i>
+                      <i
+                        data-feather="arrow-right"
+                        width="1rem"
+                        height="1rem"
+                      ></i>
                     </button>
                   </div>
                 </div>
@@ -717,8 +917,13 @@
               <!-- Profile Dropdown Starts -->
               <div class="dropdown" data-strategy="absolute">
                 <div class="dropdown-toggle pl-3">
-                  <button class="group relative flex items-center gap-x-1.5" type="button">
-                    <div class="avatar avatar-circle avatar-indicator avatar-indicator-online">
+                  <button
+                    class="group relative flex items-center gap-x-1.5"
+                    type="button"
+                  >
+                    <div
+                      class="avatar avatar-circle avatar-indicator avatar-indicator-online"
+                    >
                       <img
                         class="avatar-img group-focus-within:ring group-focus-within:ring-primary-500"
                         src="images/avatar1.png"
@@ -728,29 +933,53 @@
                   </button>
                 </div>
 
-                <div class="dropdown-content mt-1 w-56 divide-y dark:divide-slate-600">
+                <div
+                  class="dropdown-content mt-1 w-56 divide-y dark:divide-slate-600"
+                >
                   <div class="px-4 py-3">
                     <p class="text-sm">Signed in as</p>
-                    <p class="truncate text-sm font-medium">admin@example.com</p>
+                    <p class="truncate text-sm font-medium">
+                      admin@example.com
+                    </p>
                   </div>
                   <div class="py-1">
                     <a href="javascript:void(0)" class="dropdown-link">
-                      <i width="18" height="18" data-feather="user" class="text-slate-500"></i>
+                      <i
+                        width="18"
+                        height="18"
+                        data-feather="user"
+                        class="text-slate-500"
+                      ></i>
                       <span>Profile</span>
                     </a>
                     <a href="javascript:void(0)" class="dropdown-link">
-                      <i width="18" height="18" data-feather="settings" class="text-slate-500"></i>
+                      <i
+                        width="18"
+                        height="18"
+                        data-feather="settings"
+                        class="text-slate-500"
+                      ></i>
                       <span>Settings</span>
                     </a>
                     <a href="javascript:void(0)" class="dropdown-link">
-                      <i width="18" height="18" data-feather="help-circle" class="text-slate-500"></i>
+                      <i
+                        width="18"
+                        height="18"
+                        data-feather="help-circle"
+                        class="text-slate-500"
+                      ></i>
                       <span>Support</span>
                     </a>
                   </div>
                   <div class="py-1">
                     <form method="POST" action="#">
                       <button type="submit" class="dropdown-btn">
-                        <i width="18" height="18" data-feather="log-out" class="text-slate-500"></i>
+                        <i
+                          width="18"
+                          height="18"
+                          data-feather="log-out"
+                          class="text-slate-500"
+                        ></i>
                         <span>Sign out</span>
                       </button>
                     </form>
@@ -767,9 +996,11 @@
         <!-- Page Content Starts -->
         <div class="content">
           <!-- Main Content Starts -->
-          <main class="container flex-grow p-4 sm:p-6">
+          <main class="flex-grow p-4 sm:p-6">
             <!-- Page Title Starts -->
-            <div class="mb-6 flex flex-col justify-between gap-y-1 sm:flex-row sm:gap-y-0">
+            <div
+              class="mb-6 flex flex-col justify-between gap-y-1 sm:flex-row sm:gap-y-0"
+            >
               <h5>Analytics</h5>
 
               <ol class="breadcrumb">
@@ -785,7 +1016,9 @@
 
             <div class="space-y-6">
               <!-- Overview Section Start -->
-              <section class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
+              <section
+                class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4"
+              >
                 <!-- Product Views  -->
                 <div class="card">
                   <div class="card-body flex items-center gap-4">
@@ -795,11 +1028,21 @@
                       <i data-feather="box" class="text-3xl"></i>
                     </div>
                     <div class="flex flex-1 flex-col gap-1">
-                      <p class="text-sm tracking-wide text-slate-500">Product Views</p>
-                      <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <p class="text-sm tracking-wide text-slate-500">
+                        Product Views
+                      </p>
+                      <div
+                        class="flex flex-wrap items-baseline justify-between gap-2"
+                      >
                         <h4>$24,92</h4>
-                        <span class="flex items-center text-xs font-medium text-success-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i>2.2%</span
+                        <span
+                          class="flex items-center text-xs font-medium text-success-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i
+                          >2.2%</span
                         >
                       </div>
                     </div>
@@ -814,11 +1057,22 @@
                       <i class="bx bx-dollar-circle text-3xl"></i>
                     </div>
                     <div class="flex flex-1 flex-col gap-1">
-                      <p class="text-sm tracking-wide text-slate-500">Product Sold</p>
-                      <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <p class="text-sm tracking-wide text-slate-500">
+                        Product Sold
+                      </p>
+                      <div
+                        class="flex flex-wrap items-baseline justify-between gap-2"
+                      >
                         <h4>8,430</h4>
-                        <span class="flex items-center text-xs font-medium text-danger-500">
-                          <i class="h-3 w-3" stroke-width="3px" data-feather="arrow-down-left"></i> 0.5%</span
+                        <span
+                          class="flex items-center text-xs font-medium text-danger-500"
+                        >
+                          <i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-down-left"
+                          ></i>
+                          0.5%</span
                         >
                       </div>
                     </div>
@@ -833,11 +1087,22 @@
                       <i class="ti ti-thumb-up text-3xl"></i>
                     </div>
                     <div class="flex flex-1 flex-col gap-1">
-                      <p class="text-sm tracking-wide text-slate-500">Total Likes</p>
-                      <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <p class="text-sm tracking-wide text-slate-500">
+                        Total Likes
+                      </p>
+                      <div
+                        class="flex flex-wrap items-baseline justify-between gap-2"
+                      >
                         <h4>46,256</h4>
-                        <span class="flex items-center text-xs font-medium text-success-500">
-                          <i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i> 1.2%</span
+                        <span
+                          class="flex items-center text-xs font-medium text-success-500"
+                        >
+                          <i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i>
+                          1.2%</span
                         >
                       </div>
                     </div>
@@ -852,11 +1117,22 @@
                       <i class="ti ti-message-2-cog text-3xl"></i>
                     </div>
                     <div class="flex flex-1 flex-col gap-1">
-                      <p class="text-sm tracking-wide text-slate-500">Conversation</p>
-                      <div class="flex flex-wrap items-baseline justify-between gap-2">
+                      <p class="text-sm tracking-wide text-slate-500">
+                        Conversation
+                      </p>
+                      <div
+                        class="flex flex-wrap items-baseline justify-between gap-2"
+                      >
                         <h4>$200,56</h4>
-                        <span class="flex items-center text-xs font-medium text-success-500">
-                          <i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i> 3.2%</span
+                        <span
+                          class="flex items-center text-xs font-medium text-success-500"
+                        >
+                          <i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i>
+                          3.2%</span
                         >
                       </div>
                     </div>
@@ -866,30 +1142,60 @@
               <!-- Overview Section End -->
 
               <!-- Store Analytics, Active Users, Sales By Location, Top & Most Viewed Product Section Start  -->
-              <section class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+              <section
+                class="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3"
+              >
                 <!-- Store Analytics -->
                 <div class="card order-1 md:col-span-2">
                   <div class="card-body">
                     <!-- Chart wrap -->
                     <div id="chart-wrap" class="flex flex-col justify-between">
-                      <div class="flex flex-wrap items-center justify-between gap-3 md:gap-0">
+                      <div
+                        class="flex flex-wrap items-center justify-between gap-3 md:gap-0"
+                      >
                         <!-- Chart Title  -->
                         <h6>Store Analytics</h6>
                         <!-- Legends  -->
-                        <div id="store-analytics-chart-legend" class="flex items-center gap-4">
+                        <div
+                          id="store-analytics-chart-legend"
+                          class="flex items-center gap-4"
+                        >
                           <label for="visitors">
-                            <input type="checkbox" id="visitors" class="hidden" checked value="Visitors" />
+                            <input
+                              type="checkbox"
+                              id="visitors"
+                              class="hidden"
+                              checked
+                              value="Visitors"
+                            />
                             <div class="flex items-center gap-1">
-                              <div class="h-[10px] w-[10px] rounded-full bg-primary-500"></div>
-                              <p class="text-sm font-medium text-slate-600 dark:text-slate-300">Visitors</p>
+                              <div
+                                class="h-[10px] w-[10px] rounded-full bg-primary-500"
+                              ></div>
+                              <p
+                                class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                              >
+                                Visitors
+                              </p>
                             </div>
                           </label>
 
                           <label for="orders">
-                            <input type="checkbox" id="orders" class="hidden" checked value="Orders" />
+                            <input
+                              type="checkbox"
+                              id="orders"
+                              class="hidden"
+                              checked
+                              value="Orders"
+                            />
                             <div class="flex items-center gap-1">
-                              <div class="h-[10px] w-[10px] rounded-full bg-sky-500"></div>
-                              <span class="text-sm font-medium text-slate-600 dark:text-slate-300">Orders</span>
+                              <div
+                                class="h-[10px] w-[10px] rounded-full bg-sky-500"
+                              ></div>
+                              <span
+                                class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                                >Orders</span
+                              >
                             </div>
                           </label>
                         </div>
@@ -906,21 +1212,35 @@
                 </div>
                 <!-- Active Users -->
                 <div class="card order-3 col-span-1 xl:order-2">
-                  <div class="card-body flex flex-col items-center justify-between">
+                  <div
+                    class="card-body flex flex-col items-center justify-between"
+                  >
                     <!-- Header  -->
                     <div class="flex w-full justify-between">
                       <h6>Active Users</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Action
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -932,7 +1252,9 @@
                 </div>
                 <!-- Sales By Location  -->
                 <div class="card order-2 col-span-1 md:col-span-2 xl:order-3">
-                  <div class="card-body flex h-full flex-col justify-between gap-4">
+                  <div
+                    class="card-body flex h-full flex-col justify-between gap-4"
+                  >
                     <div class="flex flex-wrap justify-between gap-2">
                       <h6>Sales By Location</h6>
                       <select class="select select-sm w-full md:w-40">
@@ -940,16 +1262,27 @@
                         <option value="2">New Countries</option>
                       </select>
                     </div>
-                    <div class="grid min-h-min flex-grow grid-cols-1 gap-6 md:grid-cols-5">
+                    <div
+                      class="grid min-h-min flex-grow grid-cols-1 gap-6 md:grid-cols-5"
+                    >
                       <!-- Sales Location Chart  -->
-                      <div id="salesLocationChart" class="col-span-1 min-h-[320px] md:col-span-3"></div>
-                      <div class="col-span-1 space-y-8 self-center md:col-span-2">
+                      <div
+                        id="salesLocationChart"
+                        class="col-span-1 min-h-[320px] md:col-span-3"
+                      ></div>
+                      <div
+                        class="col-span-1 space-y-8 self-center md:col-span-2"
+                      >
                         <!-- United States  -->
                         <div class="flex items-center gap-2">
                           <span class="fi fi-us h-5 w-8"></span>
                           <div class="flex flex-1 flex-col gap-1">
                             <div class="flex items-center justify-between">
-                              <h6 class="text-sm text-slate-700 dark:text-slate-300">United States</h6>
+                              <h6
+                                class="text-sm text-slate-700 dark:text-slate-300"
+                              >
+                                United States
+                              </h6>
                               <p class="text-sm text-slate-400">50%</p>
                             </div>
                             <div
@@ -961,7 +1294,10 @@
                             >
                               <div class="progress-line">
                                 <div class="progress-line-track">
-                                  <div class="progress-line-thumb" style="width: 50%"></div>
+                                  <div
+                                    class="progress-line-thumb"
+                                    style="width: 50%"
+                                  ></div>
                                 </div>
                               </div>
                             </div>
@@ -972,7 +1308,11 @@
                           <span class="fi fi-au h-5 w-8"></span>
                           <div class="flex flex-1 flex-col gap-1">
                             <div class="flex items-center justify-between">
-                              <h6 class="text-sm text-slate-700 dark:text-slate-300">Australia</h6>
+                              <h6
+                                class="text-sm text-slate-700 dark:text-slate-300"
+                              >
+                                Australia
+                              </h6>
                               <p class="text-sm text-slate-400">35%</p>
                             </div>
                             <div
@@ -984,7 +1324,10 @@
                             >
                               <div class="progress-line">
                                 <div class="progress-line-track">
-                                  <div class="progress-line-thumb" style="width: 35%"></div>
+                                  <div
+                                    class="progress-line-thumb"
+                                    style="width: 35%"
+                                  ></div>
                                 </div>
                               </div>
                             </div>
@@ -995,7 +1338,11 @@
                           <span class="fi fi-br h-5 w-8"></span>
                           <div class="flex flex-1 flex-col gap-1">
                             <div class="flex items-center justify-between">
-                              <h6 class="text-sm text-slate-700 dark:text-slate-300">Brazil</h6>
+                              <h6
+                                class="text-sm text-slate-700 dark:text-slate-300"
+                              >
+                                Brazil
+                              </h6>
                               <p class="text-sm text-slate-400">22%</p>
                             </div>
                             <div
@@ -1007,7 +1354,10 @@
                             >
                               <div class="progress-line">
                                 <div class="progress-line-track">
-                                  <div class="progress-line-thumb" style="width: 22%"></div>
+                                  <div
+                                    class="progress-line-thumb"
+                                    style="width: 22%"
+                                  ></div>
                                 </div>
                               </div>
                             </div>
@@ -1018,7 +1368,11 @@
                           <span class="fi fi-de h-5 w-8"></span>
                           <div class="flex flex-1 flex-col gap-1">
                             <div class="flex items-center justify-between">
-                              <h6 class="text-sm text-slate-700 dark:text-slate-300">Germany</h6>
+                              <h6
+                                class="text-sm text-slate-700 dark:text-slate-300"
+                              >
+                                Germany
+                              </h6>
                               <p class="text-sm text-slate-400">52%</p>
                             </div>
                             <div
@@ -1030,7 +1384,10 @@
                             >
                               <div class="progress-line">
                                 <div class="progress-line-track">
-                                  <div class="progress-line-thumb" style="width: 52%"></div>
+                                  <div
+                                    class="progress-line-thumb"
+                                    style="width: 52%"
+                                  ></div>
                                 </div>
                               </div>
                             </div>
@@ -1048,7 +1405,10 @@
                       <div class="flex flex-wrap items-center justify-between">
                         <h6>Top Selling Product</h6>
                         <div class="flex items-center gap-2">
-                          <label for="top-selling-product-today" class="cursor-pointer">
+                          <label
+                            for="top-selling-product-today"
+                            class="cursor-pointer"
+                          >
                             <input
                               type="radio"
                               name="top-selling-product"
@@ -1061,8 +1421,14 @@
                               >Today</span
                             >
                           </label>
-                          <span class="text-sm text-slate-200 dark:text-slate-600">|</span>
-                          <label for="top-selling-product-month" class="cursor-pointer">
+                          <span
+                            class="text-sm text-slate-200 dark:text-slate-600"
+                            >|</span
+                          >
+                          <label
+                            for="top-selling-product-month"
+                            class="cursor-pointer"
+                          >
                             <input
                               type="radio"
                               name="top-selling-product"
@@ -1076,15 +1442,21 @@
                           </label>
                         </div>
                       </div>
-                      <div class="mt-4 flex items-center gap-4 rounded-primary bg-slate-50 p-4 dark:bg-slate-900">
+                      <div
+                        class="mt-4 flex items-center gap-4 rounded-primary bg-slate-50 p-4 dark:bg-slate-900"
+                      >
                         <img
                           src="images/product8.png"
                           alt="product-img"
                           class="w-20 rounded-primary bg-white p-2 dark:bg-slate-800"
                         />
                         <div class="flex flex-1 flex-col gap-1">
-                          <h3 class="text-sm font-semibold">Stylish Sunglass</h3>
-                          <p class="text-sm text-slate-500 dark:text-slate-400">New offer only $26.00</p>
+                          <h3 class="text-sm font-semibold">
+                            Stylish Sunglass
+                          </h3>
+                          <p class="text-sm text-slate-500 dark:text-slate-400">
+                            New offer only $26.00
+                          </p>
                           <div class="flex gap-1 text-xl text-warning-400">
                             <i class="bx bxs-star"></i>
                             <i class="bx bxs-star"></i>
@@ -1102,7 +1474,10 @@
                       <div class="flex flex-wrap items-center justify-between">
                         <h6>Most Viewed Product</h6>
                         <div class="flex items-center gap-2">
-                          <label for="most-viewed-product-today" class="cursor-pointer">
+                          <label
+                            for="most-viewed-product-today"
+                            class="cursor-pointer"
+                          >
                             <input
                               type="radio"
                               name="most-viewed-product"
@@ -1115,8 +1490,14 @@
                               >Today</span
                             >
                           </label>
-                          <span class="text-sm text-slate-200 dark:text-slate-600">|</span>
-                          <label for="most-viewed-product-month" class="cursor-pointer">
+                          <span
+                            class="text-sm text-slate-200 dark:text-slate-600"
+                            >|</span
+                          >
+                          <label
+                            for="most-viewed-product-month"
+                            class="cursor-pointer"
+                          >
                             <input
                               type="radio"
                               name="most-viewed-product"
@@ -1130,15 +1511,21 @@
                           </label>
                         </div>
                       </div>
-                      <div class="flex items-center gap-4 rounded-primary bg-slate-50 p-4 dark:bg-slate-900">
+                      <div
+                        class="flex items-center gap-4 rounded-primary bg-slate-50 p-4 dark:bg-slate-900"
+                      >
                         <img
                           src="images/product7.png"
                           alt="product-img"
                           class="w-20 rounded-primary bg-white p-2 dark:bg-slate-800"
                         />
                         <div class="flex flex-1 flex-col gap-1">
-                          <h3 class="text-sm font-semibold">Trending Oz Pro Shoes</h3>
-                          <p class="text-sm text-slate-500 dark:text-slate-400">New offer only $105.00</p>
+                          <h3 class="text-sm font-semibold">
+                            Trending Oz Pro Shoes
+                          </h3>
+                          <p class="text-sm text-slate-500 dark:text-slate-400">
+                            New offer only $105.00
+                          </p>
                           <div class="flex gap-1 text-xl text-warning-500">
                             <i class="bx bxs-star"></i>
                             <i class="bx bxs-star"></i>
@@ -1164,15 +1551,27 @@
                       <h6>Monthly Campaign State</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Action
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -1188,11 +1587,21 @@
                           <i class="ti ti-refresh text-3xl"></i>
                         </div>
                         <div>
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">Retargeted</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            Retargeted
+                          </h6>
                           <p class="text-sm text-slate-400">14,679</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-success-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i>20%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-success-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i
+                          >20%</span
                         >
                       </div>
                       <!-- Opened  -->
@@ -1203,11 +1612,21 @@
                           <i class="ti ti-external-link text-3xl"></i>
                         </div>
                         <div>
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">Opened</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            Opened
+                          </h6>
                           <p class="text-sm text-slate-400">12,675</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-success-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i>35%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-success-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i
+                          >35%</span
                         >
                       </div>
 
@@ -1219,11 +1638,21 @@
                           <i class="ti ti-hand-click text-3xl"></i>
                         </div>
                         <div>
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">Clicked</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            Clicked
+                          </h6>
                           <p class="text-sm text-slate-400">6,320</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-danger-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-down-left"></i>10%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-danger-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-down-left"
+                          ></i
+                          >10%</span
                         >
                       </div>
 
@@ -1235,11 +1664,21 @@
                           <i class="ti ti-message-exclamation text-3xl"></i>
                         </div>
                         <div>
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">Complaints</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            Complaints
+                          </h6>
                           <p class="text-sm text-slate-400">575</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-danger-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-down-left"></i>02%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-danger-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-down-left"
+                          ></i
+                          >02%</span
                         >
                       </div>
                     </div>
@@ -1253,15 +1692,27 @@
                       <h6>Source Visitors</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Actions </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Actions
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -1277,13 +1728,21 @@
                           <i class="ti ti-social text-3xl"></i>
                         </div>
                         <div>
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-300">
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
                             Social Network
                           </p>
                           <p class="text-sm text-slate-400">31.4k</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-danger-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-down-left"></i>20%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-danger-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-down-left"
+                          ></i
+                          >20%</span
                         >
                       </div>
                       <!-- Direct Source  -->
@@ -1294,13 +1753,21 @@
                           <i class="ti ti-world-search text-3xl"></i>
                         </div>
                         <div>
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-300">
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
                             Direct Source
                           </p>
                           <p class="text-sm text-slate-400">1.4k</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-success-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i>15%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-success-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i
+                          >15%</span
                         >
                       </div>
 
@@ -1312,11 +1779,21 @@
                           <i class="ti ti-social text-3xl"></i>
                         </div>
                         <div class="flex flex-col">
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">ADVT</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            ADVT
+                          </h6>
                           <p class="text-sm text-slate-400">31.2k</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-success-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-up-right"></i>16%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-success-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-up-right"
+                          ></i
+                          >16%</span
                         >
                       </div>
 
@@ -1328,11 +1805,21 @@
                           <i class="ti ti-users-group text-3xl"></i>
                         </div>
                         <div class="flex flex-col">
-                          <h6 class="text-sm font-medium text-slate-600 dark:text-slate-300">Referrals</h6>
+                          <h6
+                            class="text-sm font-medium text-slate-600 dark:text-slate-300"
+                          >
+                            Referrals
+                          </h6>
                           <p class="text-sm text-slate-400">345</p>
                         </div>
-                        <span class="ml-auto flex items-center text-sm font-medium text-danger-500"
-                          ><i class="h-3 w-3" stroke-width="3px" data-feather="arrow-down-left"></i>08%</span
+                        <span
+                          class="ml-auto flex items-center text-sm font-medium text-danger-500"
+                          ><i
+                            class="h-3 w-3"
+                            stroke-width="3px"
+                            data-feather="arrow-down-left"
+                          ></i
+                          >08%</span
                         >
                       </div>
                     </div>
@@ -1350,15 +1837,27 @@
                       <h6>Top Sellers</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Action
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -1383,11 +1882,19 @@
                             <td>
                               <div class="flex items-center gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar1.png" class="avatar-img" alt="avatar-img" />
+                                  <img
+                                    src="images/avatar1.png"
+                                    class="avatar-img"
+                                    alt="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="whitespace-nowrap font-medium">Wade Warren</p>
-                                  <p class="text-xs text-slate-400">Apple Store Online</p>
+                                  <p class="whitespace-nowrap font-medium">
+                                    Wade Warren
+                                  </p>
+                                  <p class="text-xs text-slate-400">
+                                    Apple Store Online
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1407,11 +1914,19 @@
                             <td>
                               <div class="flex items-center gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar2.png" class="avatar-img" alt="avatar-img" />
+                                  <img
+                                    src="images/avatar2.png"
+                                    class="avatar-img"
+                                    alt="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="whitespace-nowrap font-medium">Afrad Bhuyian</p>
-                                  <p class="text-xs text-slate-400">Acme Corporation</p>
+                                  <p class="whitespace-nowrap font-medium">
+                                    Afrad Bhuyian
+                                  </p>
+                                  <p class="text-xs text-slate-400">
+                                    Acme Corporation
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1431,11 +1946,19 @@
                             <td>
                               <div class="flex items-center gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar3.png" class="avatar-img" alt="avatar-img" />
+                                  <img
+                                    src="images/avatar3.png"
+                                    class="avatar-img"
+                                    alt="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="whitespace-nowrap font-medium">Robert Fox</p>
-                                  <p class="text-xs text-slate-400">Omega Solutions</p>
+                                  <p class="whitespace-nowrap font-medium">
+                                    Robert Fox
+                                  </p>
+                                  <p class="text-xs text-slate-400">
+                                    Omega Solutions
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1455,11 +1978,19 @@
                             <td>
                               <div class="flex items-center gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar4.png" class="avatar-img" alt="avatar-img" />
+                                  <img
+                                    src="images/avatar4.png"
+                                    class="avatar-img"
+                                    alt="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="whitespace-nowrap font-medium">John William</p>
-                                  <p class="text-xs text-slate-400">Phoenix Electronics</p>
+                                  <p class="whitespace-nowrap font-medium">
+                                    John William
+                                  </p>
+                                  <p class="text-xs text-slate-400">
+                                    Phoenix Electronics
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1479,11 +2010,19 @@
                             <td>
                               <div class="flex items-center gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDYuMC1jMDAyIDc5LjE2NDM2MCwgMjAyMC8wMi8xMy0wMTowNzoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIxLjEgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjIzMDI1RUZBQ0YwRDExRUQ5NThFOUFFOUVBRjFEOTc5IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjIzMDI1RUZCQ0YwRDExRUQ5NThFOUFFOUVBRjFEOTc5Ij4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6MjMwMjVFRjhDRjBEMTFFRDk1OEU5QUU5RUFGMUQ5NzkiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6MjMwMjVFRjlDRjBEMTFFRDk1OEU5QUU5RUFGMUQ5NzkiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz49cjvrAAALx0lEQVR42sRaa2wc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" class="avatar-img" alt="avatar-img" />
+                                  <img
+                                    src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyNpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDYuMC1jMDAyIDc5LjE2NDM2MCwgMjAyMC8wMi8xMy0wMTowNzoyMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDIxLjEgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjIzMDI1RUZBQ0YwRDExRUQ5NThFOUFFOUVBRjFEOTc5IiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjIzMDI1RUZCQ0YwRDExRUQ5NThFOUFFOUVBRjFEOTc5Ij4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6MjMwMjVFRjhDRjBEMTFFRDk1OEU5QUU5RUFGMUQ5NzkiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6MjMwMjVFRjlDRjBEMTFFRDk1OEU5QUU5RUFGMUQ5NzkiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz49cjvrAAALx0lEQVR42sRaa2wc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"
+                                    class="avatar-img"
+                                    alt="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="whitespace-nowrap font-medium">Ahmed Imtiaz</p>
-                                  <p class="text-xs text-slate-400">Thunderbolt Inc</p>
+                                  <p class="whitespace-nowrap font-medium">
+                                    Ahmed Imtiaz
+                                  </p>
+                                  <p class="text-xs text-slate-400">
+                                    Thunderbolt Inc
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1517,15 +2056,27 @@
                       <h6>Customer Satisfaction</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Action
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -1535,77 +2086,147 @@
 
                     <!-- Performance Score Progress -->
                     <div class="mt-4 flex w-full gap-[6px]">
-                      <div class="h-2 w-[40%] rounded-primary bg-primary-500"></div>
-                      <div class="h-2 w-[20%] rounded-primary bg-success-500"></div>
-                      <div class="h-2 w-[18%] rounded-primary bg-info-500"></div>
-                      <div class="h-2 w-[12%] rounded-primary bg-warning-500"></div>
-                      <div class="h-2 w-[10%] rounded-primary bg-danger-500"></div>
+                      <div
+                        class="h-2 w-[40%] rounded-primary bg-primary-500"
+                      ></div>
+                      <div
+                        class="h-2 w-[20%] rounded-primary bg-success-500"
+                      ></div>
+                      <div
+                        class="h-2 w-[18%] rounded-primary bg-info-500"
+                      ></div>
+                      <div
+                        class="h-2 w-[12%] rounded-primary bg-warning-500"
+                      ></div>
+                      <div
+                        class="h-2 w-[10%] rounded-primary bg-danger-500"
+                      ></div>
                     </div>
                     <br />
                     <div class="space-y-8 overflow-x-auto">
                       <!-- Excellent -->
                       <div class="grid w-full grid-cols-3">
                         <div class="flex items-center gap-2">
-                          <div class="h-[14px] w-[14px] rounded-full border-2 border-primary-500"></div>
-                          <p class="whitespace-nowrap text-sm font-medium">Excellent</p>
+                          <div
+                            class="h-[14px] w-[14px] rounded-full border-2 border-primary-500"
+                          ></div>
+                          <p class="whitespace-nowrap text-sm font-medium">
+                            Excellent
+                          </p>
                         </div>
                         <div class="flex items-center justify-center">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">3760</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            3760
+                          </p>
                         </div>
                         <div class="flex items-center justify-end">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">40%</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            40%
+                          </p>
                         </div>
                       </div>
                       <!-- Very Good  -->
                       <div class="grid w-full grid-cols-3">
                         <div class="flex items-center gap-2">
-                          <div class="h-[14px] w-[14px] rounded-full border-2 border-success-500"></div>
-                          <p class="whitespace-nowrap text-sm font-medium">Very Good</p>
+                          <div
+                            class="h-[14px] w-[14px] rounded-full border-2 border-success-500"
+                          ></div>
+                          <p class="whitespace-nowrap text-sm font-medium">
+                            Very Good
+                          </p>
                         </div>
                         <div class="flex items-center justify-center">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">1880</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            1880
+                          </p>
                         </div>
                         <div class="flex items-center justify-end">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">20%</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            20%
+                          </p>
                         </div>
                       </div>
                       <!-- Good  -->
                       <div class="grid w-full grid-cols-3">
                         <div class="flex items-center gap-2">
-                          <div class="h-[14px] w-[14px] rounded-full border-2 border-info-500"></div>
-                          <p class="whitespace-nowrap text-sm font-medium">Good</p>
+                          <div
+                            class="h-[14px] w-[14px] rounded-full border-2 border-info-500"
+                          ></div>
+                          <p class="whitespace-nowrap text-sm font-medium">
+                            Good
+                          </p>
                         </div>
                         <div class="flex items-center justify-center">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">1692</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            1692
+                          </p>
                         </div>
                         <div class="flex items-center justify-end">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">18%</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            18%
+                          </p>
                         </div>
                       </div>
                       <!-- Poor  -->
                       <div class="grid w-full grid-cols-3">
                         <div class="flex items-center gap-2">
-                          <div class="h-[14px] w-[14px] rounded-full border-2 border-warning-500"></div>
-                          <p class="whitespace-nowrap text-sm font-medium">Poor</p>
+                          <div
+                            class="h-[14px] w-[14px] rounded-full border-2 border-warning-500"
+                          ></div>
+                          <p class="whitespace-nowrap text-sm font-medium">
+                            Poor
+                          </p>
                         </div>
                         <div class="flex items-center justify-center">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">1128</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            1128
+                          </p>
                         </div>
                         <div class="flex items-center justify-end">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">12%</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            12%
+                          </p>
                         </div>
                       </div>
                       <!-- Very Poor  -->
                       <div class="grid w-full grid-cols-3">
                         <div class="flex items-center gap-2">
-                          <div class="h-[14px] w-[14px] rounded-full border-2 border-danger-500"></div>
-                          <p class="whitespace-nowrap text-sm font-medium">Very Poor</p>
+                          <div
+                            class="h-[14px] w-[14px] rounded-full border-2 border-danger-500"
+                          ></div>
+                          <p class="whitespace-nowrap text-sm font-medium">
+                            Very Poor
+                          </p>
                         </div>
                         <div class="flex items-center justify-center">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">940</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            940
+                          </p>
                         </div>
                         <div class="flex items-center justify-end">
-                          <p class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400">10%</p>
+                          <p
+                            class="whitespace-nowrap text-sm font-medium text-slate-600 dark:text-slate-400"
+                          >
+                            10%
+                          </p>
                         </div>
                       </div>
                     </div>
@@ -1613,21 +2234,35 @@
                 </div>
                 <!-- Top Customers  -->
                 <div class="card">
-                  <div class="card-body flex h-full flex-col justify-between gap-2">
+                  <div
+                    class="card-body flex h-full flex-col justify-between gap-2"
+                  >
                     <!-- Header  -->
                     <div class="flex w-full justify-between">
                       <h6>Top Customers</h6>
                       <div class="dropdown" data-placement="bottom-end">
                         <div class="dropdown-toggle">
-                          <i class="ti ti-dots-vertical text-lg text-slate-500"></i>
+                          <i
+                            class="ti ti-dots-vertical text-lg text-slate-500"
+                          ></i>
                         </div>
                         <div class="dropdown-content w-[160px]">
                           <ul class="dropdown-list">
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Action
+                              </a>
                             </li>
                             <li class="dropdown-list-item">
-                              <a href="javascript:void(0)" class="dropdown-link gap-2"> Another Action </a>
+                              <a
+                                href="javascript:void(0)"
+                                class="dropdown-link gap-2"
+                              >
+                                Another Action
+                              </a>
                             </li>
                           </ul>
                         </div>
@@ -1653,11 +2288,19 @@
                             <td>
                               <div class="flex gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar1.png" alt="avatar-img" class="avatar-img" />
+                                  <img
+                                    src="images/avatar1.png"
+                                    alt="avatar-img"
+                                    class="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="text-sm font-medium">Ahmed Shakil</p>
-                                  <p class="text-xs font-normal text-slate-400">ahmed@example.com</p>
+                                  <p class="text-sm font-medium">
+                                    Ahmed Shakil
+                                  </p>
+                                  <p class="text-xs font-normal text-slate-400">
+                                    ahmed@example.com
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1669,11 +2312,19 @@
                             <td>
                               <div class="flex gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar2.png" alt="avatar-img" class="avatar-img" />
+                                  <img
+                                    src="images/avatar2.png"
+                                    alt="avatar-img"
+                                    class="avatar-img"
+                                  />
                                 </div>
                                 <div>
-                                  <p class="text-sm font-medium">Mehedi Hasan</p>
-                                  <p class="text-xs font-normal text-slate-400">mehedi@example.com</p>
+                                  <p class="text-sm font-medium">
+                                    Mehedi Hasan
+                                  </p>
+                                  <p class="text-xs font-normal text-slate-400">
+                                    mehedi@example.com
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1685,11 +2336,17 @@
                             <td>
                               <div class="flex gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar3.png" alt="avatar-img" class="avatar-img" />
+                                  <img
+                                    src="images/avatar3.png"
+                                    alt="avatar-img"
+                                    class="avatar-img"
+                                  />
                                 </div>
                                 <div>
                                   <p class="font-medium">Mirazul Islam</p>
-                                  <p class="text-xs font-normal text-slate-400">mirazul@example.com</p>
+                                  <p class="text-xs font-normal text-slate-400">
+                                    mirazul@example.com
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1701,11 +2358,17 @@
                             <td>
                               <div class="flex gap-2">
                                 <div class="avatar avatar-circle">
-                                  <img src="images/avatar4.png" alt="avatar-img" class="avatar-img" />
+                                  <img
+                                    src="images/avatar4.png"
+                                    alt="avatar-img"
+                                    class="avatar-img"
+                                  />
                                 </div>
                                 <div>
                                   <p class="font-medium">Tanvir Ahmed</p>
-                                  <p class="text-xs font-normal text-slate-400">tanvir@example.com</p>
+                                  <p class="text-xs font-normal text-slate-400">
+                                    tanvir@example.com
+                                  </p>
                                 </div>
                               </div>
                             </td>
@@ -1728,14 +2391,23 @@
           <footer class="footer">
             <p class="text-sm">
               Copyright © 2023
-              <a class="text-primary-500 hover:underline" href="index.html" target="_blank">
+              <a
+                class="text-primary-500 hover:underline"
+                href="index.html"
+                target="_blank"
+              >
                 Admin Toolkit
               </a>
             </p>
 
             <p class="flex items-center gap-1 text-sm">
               Hand-crafted &amp; Made with
-              <i class="text-danger-500" data-feather="heart" height="1em" width="1em"></i>
+              <i
+                class="text-danger-500"
+                data-feather="heart"
+                height="1em"
+                width="1em"
+              ></i>
             </p>
           </footer>
           <!-- Footer Ends -->
@@ -1773,9 +2445,7 @@
       </div>
       <!-- Search Modal Ends -->
     </div>
-    
-    
   </body>
 
-<!-- Mirrored from www.getadmintoolkit.com/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:51 GMT -->
+  <!-- Mirrored from www.getadmintoolkit.com/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:51 GMT -->
 </html>

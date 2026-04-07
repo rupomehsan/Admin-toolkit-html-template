@@ -1,0 +1,30 @@
+/*
+ * Custom Styles - Admin Toolkit
+ * Optimized sidebar collapsed state handling
+ */
+
+/* Base wrapper styles - default collapsed state (mobile-first approach) */
+body .wrapper {
+  margin-left: 5rem;
+  transition: margin-left 0.3s ease;
+}
+
+/* Expanded sidebar on large screens when NOT collapsed */
+@media (min-width: 1024px) {
+  body .wrapper {
+    margin-left: 18rem;
+  }
+
+  /* Collapsed sidebar on large screens - maintains 5rem margin */
+  body .sidebar.collapsed ~ * .wrapper,
+  body:has(.sidebar.collapsed) .wrapper {
+    margin-left: 5rem;
+  }
+}
+
+/* Mobile - sidebar collapsed by default */
+@media (max-width: 1023px) {
+  body .wrapper {
+    margin-left: 5rem;
+  }
+}

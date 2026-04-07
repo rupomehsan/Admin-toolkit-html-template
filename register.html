@@ -1,9 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  
-<!-- Mirrored from www.getadmintoolkit.com/register.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:43 GMT -->
-<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<head>
+  <!-- Mirrored from www.getadmintoolkit.com/register.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:43 GMT -->
+  <!-- Added by HTTrack --><meta
+    http-equiv="content-type"
+    content="text/html;charset=utf-8"
+  /><!-- /Added by HTTrack -->
+  <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,24 +21,28 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&amp;display=swap"
       rel="stylesheet"
     />
-    
+
     <script>
       if (
-        localStorage.getItem('theme') === 'dark' ||
-        (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
       ) {
-        document.documentElement.classList.add('dark');
+        document.documentElement.classList.add("dark");
       } else {
-        document.documentElement.classList.remove('dark');
+        document.documentElement.classList.remove("dark");
       }
     </script>
-    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="css/app.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/custom.css" />
   </head>
 
   <body>
     <div id="app" class="flex min-h-screen w-full items-center justify-center">
       <!-- Main Content Starts -->
-      <main class="container flex-grow p-4 sm:p-6">
+      <main class="flex-grow p-4 sm:p-6">
         <div class="card mx-auto w-full max-w-md">
           <div class="card-body px-10 py-12">
             <div class="flex flex-col items-center justify-center">
@@ -48,12 +54,20 @@
               <!-- Fullname -->
               <div>
                 <label class="label mb-1">Full Name</label>
-                <input type="text" class="input" placeholder="Enter Your Full Name" />
+                <input
+                  type="text"
+                  class="input"
+                  placeholder="Enter Your Full Name"
+                />
               </div>
               <!-- Email -->
               <div>
                 <label class="label mb-1">Email</label>
-                <input type="text" class="input" placeholder="Enter Your Email" />
+                <input
+                  type="text"
+                  class="input"
+                  placeholder="Enter Your Email"
+                />
               </div>
               <!-- Password -->
               <div>
@@ -63,7 +77,11 @@
               <!-- Confirm Password-->
               <div>
                 <label class="label mb-1">Confirm Password</label>
-                <input type="password" class="input" placeholder="Confirm Password" />
+                <input
+                  type="password"
+                  class="input"
+                  placeholder="Confirm Password"
+                />
               </div>
             </div>
             <!-- Remember & Forgot-->
@@ -74,19 +92,36 @@
                   class="h-4 w-4 rounded border-slate-300 bg-transparent text-primary-500 shadow-sm transition-all duration-150 checked:hover:shadow-none focus:ring-0 focus:ring-offset-0 enabled:hover:shadow disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-600"
                   id="remember-me"
                 />
-                <label for="remember-me" class="label text-slate-400">I accept</label>
+                <label for="remember-me" class="label text-slate-400"
+                  >I accept</label
+                >
               </div>
-              <a href="#" class="ml-2 text-sm text-primary-500 hover:underline">Terms & Condition</a>
+              <a href="#" class="ml-2 text-sm text-primary-500 hover:underline"
+                >Terms & Condition</a
+              >
             </div>
             <!-- Login Button -->
             <div class="mt-8">
               <button class="btn btn-primary w-full py-2.5">Login</button>
-              <div class="relative mt-4 flex h-6 items-center justify-center py-4">
-                <div class="h-[1px] w-full bg-slate-200 dark:bg-slate-600"></div>
-                <div class="t absolute w-10 bg-white text-center text-xs text-slate-400 dark:bg-slate-800">Or</div>
+              <div
+                class="relative mt-4 flex h-6 items-center justify-center py-4"
+              >
+                <div
+                  class="h-[1px] w-full bg-slate-200 dark:bg-slate-600"
+                ></div>
+                <div
+                  class="t absolute w-10 bg-white text-center text-xs text-slate-400 dark:bg-slate-800"
+                >
+                  Or
+                </div>
               </div>
               <button class="btn btn-outline-primary mt-4 w-full gap-3 py-2">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="24px" height="24px">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 48 48"
+                  width="24px"
+                  height="24px"
+                >
                   <path
                     fill="#FFC107"
                     d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"
@@ -111,7 +146,11 @@
             <div class="mt-4 flex justify-center">
               <p class="text-sm text-slate-600 dark:text-slate-300">
                 Already have an Account?
-                <a href="login.html" class="text-sm text-primary-500 hover:underline">Login</a>
+                <a
+                  href="login.html"
+                  class="text-sm text-primary-500 hover:underline"
+                  >Login</a
+                >
               </p>
             </div>
           </div>
@@ -121,5 +160,5 @@
     </div>
   </body>
 
-<!-- Mirrored from www.getadmintoolkit.com/register.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:43 GMT -->
+  <!-- Mirrored from www.getadmintoolkit.com/register.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:43 GMT -->
 </html>

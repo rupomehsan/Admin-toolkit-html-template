@@ -1,9 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  
-<!-- Mirrored from www.getadmintoolkit.com/form-layout.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:41 GMT -->
-<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
-<head>
+  <!-- Mirrored from www.getadmintoolkit.com/form-layout.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:41 GMT -->
+  <!-- Added by HTTrack --><meta
+    http-equiv="content-type"
+    content="text/html;charset=utf-8"
+  /><!-- /Added by HTTrack -->
+  <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,36 +21,46 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&amp;display=swap"
       rel="stylesheet"
     />
-    
+
     <script>
       if (
-        localStorage.getItem('theme') === 'dark' ||
-        (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        localStorage.getItem("theme") === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
       ) {
-        document.documentElement.classList.add('dark');
+        document.documentElement.classList.add("dark");
       } else {
-        document.documentElement.classList.remove('dark');
+        document.documentElement.classList.remove("dark");
       }
     </script>
-    
+
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" href="css/app.css">
-    
+    <link rel="stylesheet" href="css/app.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/custom.css" />
+
     <!-- Feather Icons -->
     <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
-    
+
     <!-- Popper.js (required for Tippy.js) -->
     <script src="https://unpkg.com/@popperjs/core@2"></script>
-    
+
     <!-- Tippy.js for tooltips -->
     <script src="https://unpkg.com/tippy.js@6"></script>
-    
+
     <!-- ApexCharts -->
     <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
-    
+
     <!-- Initialization Script -->
     <script src="js/init.js"></script>
   </head>
@@ -66,11 +78,15 @@
 
             <div class="sidebar-logo-text">
               <h1 class="flex text-xl">
-                <span class="font-bold text-slate-800 dark:text-slate-200"> Admin </span>
+                <span class="font-bold text-slate-800 dark:text-slate-200">
+                  Admin
+                </span>
                 <span class="font-semibold text-primary-500">Toolkit</span>
               </h1>
 
-              <p class="whitespace-nowrap text-xs text-slate-400">Simple &amp; Customizable</p>
+              <p class="whitespace-nowrap text-xs text-slate-400">
+                Simple &amp; Customizable
+              </p>
             </div>
           </div>
         </a>
@@ -91,10 +107,14 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="index.html" class="sidebar-submenu-item"> Analytics </a>
+                <a href="index.html" class="sidebar-submenu-item">
+                  Analytics
+                </a>
               </li>
               <li>
-                <a href="ecommerce.html" class="sidebar-submenu-item">Ecommerce</a>
+                <a href="ecommerce.html" class="sidebar-submenu-item"
+                  >Ecommerce</a
+                >
               </li>
             </ul>
           </li>
@@ -141,11 +161,15 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="invoice-create.html" class="sidebar-submenu-item"> Create </a>
+                <a href="invoice-create.html" class="sidebar-submenu-item">
+                  Create
+                </a>
               </li>
 
               <li>
-                <a href="invoice-details.html" class="sidebar-submenu-item"> Details </a>
+                <a href="invoice-details.html" class="sidebar-submenu-item">
+                  Details
+                </a>
               </li>
             </ul>
           </li>
@@ -162,20 +186,30 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="product-list.html" class="sidebar-submenu-item"> Product List </a>
+                <a href="product-list.html" class="sidebar-submenu-item">
+                  Product List
+                </a>
               </li>
 
               <li>
-                <a href="product-edit.html" class="sidebar-submenu-item"> Product Edit </a>
+                <a href="product-edit.html" class="sidebar-submenu-item">
+                  Product Edit
+                </a>
               </li>
               <li>
-                <a href="order-list.html" class="sidebar-submenu-item"> Order List </a>
+                <a href="order-list.html" class="sidebar-submenu-item">
+                  Order List
+                </a>
               </li>
               <li>
-                <a href="order-details.html" class="sidebar-submenu-item"> Order Details </a>
+                <a href="order-details.html" class="sidebar-submenu-item">
+                  Order Details
+                </a>
               </li>
               <li>
-                <a href="customer-list.html" class="sidebar-submenu-item"> Customer List </a>
+                <a href="customer-list.html" class="sidebar-submenu-item">
+                  Customer List
+                </a>
               </li>
             </ul>
           </li>
@@ -195,7 +229,9 @@
                 <a href="user-list.html" class="sidebar-submenu-item">List</a>
               </li>
               <li>
-                <a href="profile.html" class="sidebar-submenu-item"> Profile </a>
+                <a href="profile.html" class="sidebar-submenu-item">
+                  Profile
+                </a>
               </li>
             </ul>
           </li>
@@ -214,7 +250,9 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="accordion.html" class="sidebar-submenu-item"> Accordion </a>
+                <a href="accordion.html" class="sidebar-submenu-item">
+                  Accordion
+                </a>
               </li>
               <li>
                 <a href="alert.html" class="sidebar-submenu-item">Alert</a>
@@ -232,35 +270,51 @@
                 <a href="card.html" class="sidebar-submenu-item">Card</a>
               </li>
               <li>
-                <a href="carousel.html" class="sidebar-submenu-item"> Carousel </a>
+                <a href="carousel.html" class="sidebar-submenu-item">
+                  Carousel
+                </a>
               </li>
 
               <li>
                 <a href="drawer.html" class="sidebar-submenu-item">Drawer</a>
               </li>
               <li>
-                <a href="dropdown.html" class="sidebar-submenu-item"> Dropdown </a>
+                <a href="dropdown.html" class="sidebar-submenu-item">
+                  Dropdown
+                </a>
               </li>
               <li>
-                <a href="list-group.html" class="sidebar-submenu-item"> List Group </a>
+                <a href="list-group.html" class="sidebar-submenu-item">
+                  List Group
+                </a>
               </li>
               <li>
                 <a href="modal.html" class="sidebar-submenu-item">Modal</a>
               </li>
               <li>
-                <a href="pagination.html" class="sidebar-submenu-item"> Pagination </a>
+                <a href="pagination.html" class="sidebar-submenu-item">
+                  Pagination
+                </a>
               </li>
               <li>
-                <a href="progress-bar.html" class="sidebar-submenu-item"> Progress </a>
+                <a href="progress-bar.html" class="sidebar-submenu-item">
+                  Progress
+                </a>
               </li>
               <li>
-                <a href="skeleton.html" class="sidebar-submenu-item"> Skeleton </a>
+                <a href="skeleton.html" class="sidebar-submenu-item">
+                  Skeleton
+                </a>
               </li>
               <li>
-                <a href="skeleton.html" class="sidebar-submenu-item"> Skeleton </a>
+                <a href="skeleton.html" class="sidebar-submenu-item">
+                  Skeleton
+                </a>
               </li>
               <li>
-                <a href="spinner.html" class="sidebar-submenu-item"> Spinner </a>
+                <a href="spinner.html" class="sidebar-submenu-item">
+                  Spinner
+                </a>
               </li>
               <li>
                 <a href="tabs.html" class="sidebar-submenu-item">Tab</a>
@@ -269,7 +323,9 @@
                 <a href="toast.html" class="sidebar-submenu-item">Toast</a>
               </li>
               <li>
-                <a href="tooltip.html" class="sidebar-submenu-item"> Tooltip </a>
+                <a href="tooltip.html" class="sidebar-submenu-item">
+                  Tooltip
+                </a>
               </li>
             </ul>
           </li>
@@ -289,13 +345,19 @@
                 <a href="input.html" class="sidebar-submenu-item">Input</a>
               </li>
               <li>
-                <a href="input-group.html" class="sidebar-submenu-item"> Input Group </a>
+                <a href="input-group.html" class="sidebar-submenu-item">
+                  Input Group
+                </a>
               </li>
               <li>
-                <a href="textarea.html" class="sidebar-submenu-item"> Textarea </a>
+                <a href="textarea.html" class="sidebar-submenu-item">
+                  Textarea
+                </a>
               </li>
               <li>
-                <a href="checkbox.html" class="sidebar-submenu-item"> Checkbox </a>
+                <a href="checkbox.html" class="sidebar-submenu-item">
+                  Checkbox
+                </a>
               </li>
               <li>
                 <a href="radio.html" class="sidebar-submenu-item">Radio</a>
@@ -308,19 +370,27 @@
               </li>
 
               <li>
-                <a href="datepicker.html" class="sidebar-submenu-item"> Datepicker </a>
+                <a href="datepicker.html" class="sidebar-submenu-item">
+                  Datepicker
+                </a>
               </li>
               <li>
                 <a href="editor.html" class="sidebar-submenu-item">Editor</a>
               </li>
               <li>
-                <a href="uploader.html" class="sidebar-submenu-item"> Uploader </a>
+                <a href="uploader.html" class="sidebar-submenu-item">
+                  Uploader
+                </a>
               </li>
               <li>
-                <a href="form-layout.html" class="sidebar-submenu-item active">Layout</a>
+                <a href="form-layout.html" class="sidebar-submenu-item active"
+                  >Layout</a
+                >
               </li>
               <li>
-                <a href="form-validation.html" class="sidebar-submenu-item"> Validation </a>
+                <a href="form-validation.html" class="sidebar-submenu-item">
+                  Validation
+                </a>
               </li>
             </ul>
           </li>
@@ -337,10 +407,14 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="basic-table.html" class="sidebar-submenu-item"> Basic Table </a>
+                <a href="basic-table.html" class="sidebar-submenu-item">
+                  Basic Table
+                </a>
               </li>
               <li>
-                <a href="data-table.html" class="sidebar-submenu-item"> Data Table </a>
+                <a href="data-table.html" class="sidebar-submenu-item">
+                  Data Table
+                </a>
               </li>
             </ul>
           </li>
@@ -389,13 +463,19 @@
                 <a href="login.html" class="sidebar-submenu-item">Login</a>
               </li>
               <li>
-                <a href="register.html" class="sidebar-submenu-item"> Register </a>
+                <a href="register.html" class="sidebar-submenu-item">
+                  Register
+                </a>
               </li>
               <li>
-                <a href="recover-password.html" class="sidebar-submenu-item"> Forgot Password </a>
+                <a href="recover-password.html" class="sidebar-submenu-item">
+                  Forgot Password
+                </a>
               </li>
               <li>
-                <a href="reset-password.html" class="sidebar-submenu-item"> Reset Password </a>
+                <a href="reset-password.html" class="sidebar-submenu-item">
+                  Reset Password
+                </a>
               </li>
             </ul>
           </li>
@@ -412,22 +492,34 @@
             </a>
             <ul class="sidebar-submenu">
               <li>
-                <a href="starter.html" class="sidebar-submenu-item"> Starter Page </a>
+                <a href="starter.html" class="sidebar-submenu-item">
+                  Starter Page
+                </a>
               </li>
               <li>
-                <a href="comming-soon.html" class="sidebar-submenu-item"> Coming Soon </a>
+                <a href="comming-soon.html" class="sidebar-submenu-item">
+                  Coming Soon
+                </a>
               </li>
               <li>
-                <a href="maintenance.html" class="sidebar-submenu-item"> Maintenance </a>
+                <a href="maintenance.html" class="sidebar-submenu-item">
+                  Maintenance
+                </a>
               </li>
               <li>
-                <a href="404-error.html" class="sidebar-submenu-item"> Error 404 </a>
+                <a href="404-error.html" class="sidebar-submenu-item">
+                  Error 404
+                </a>
               </li>
               <li>
-                <a href="500-error.html" class="sidebar-submenu-item"> Error 500 </a>
+                <a href="500-error.html" class="sidebar-submenu-item">
+                  Error 500
+                </a>
               </li>
               <li>
-                <a href="not-authorized.html" class="sidebar-submenu-item"> Not Authorized </a>
+                <a href="not-authorized.html" class="sidebar-submenu-item">
+                  Not Authorized
+                </a>
               </li>
             </ul>
           </li>
@@ -470,7 +562,12 @@
                 data-trigger="search-modal"
                 class="group hidden h-10 w-72 items-center overflow-hidden rounded-primary bg-slate-100 px-3 shadow-sm dark:border-transparent dark:bg-slate-700 sm:flex"
               >
-                <i class="text-slate-400" width="1em" height="1em" data-feather="search"></i>
+                <i
+                  class="text-slate-400"
+                  width="1em"
+                  height="1em"
+                  data-feather="search"
+                ></i>
                 <span class="ml-2 text-sm text-slate-400">Search</span>
               </button>
               <!-- Searchbar Ends -->
@@ -482,7 +579,10 @@
               <!-- Language Dropdown Starts -->
               <div class="dropdown" data-strategy="absolute">
                 <div class="dropdown-toggle">
-                  <button type="button" class="inline-flex items-center gap-2 text-sm">
+                  <button
+                    type="button"
+                    class="inline-flex items-center gap-2 text-sm"
+                  >
                     <span class="fi fi-gb"></span>
                     <span class="hidden md:inline-block">English</span>
                     <span class="inline-block md:hidden">EN</span>
@@ -544,30 +644,59 @@
               <!-- Mobile Search Ends -->
 
               <!-- Dark Mood Toggle Starts -->
-              <div class="dropdown" data-strategy="absolute" id="theme-switcher-dropdown">
-                <button class="dropdown-toggle focus:text-primary-500" type="button">
-                  <i class="hidden dark:block" width="24" height="24" data-feather="moon"></i>
-                  <i class="block dark:hidden" width="24" height="24" data-feather="sun"></i>
+              <div
+                class="dropdown"
+                data-strategy="absolute"
+                id="theme-switcher-dropdown"
+              >
+                <button
+                  class="dropdown-toggle focus:text-primary-500"
+                  type="button"
+                >
+                  <i
+                    class="hidden dark:block"
+                    width="24"
+                    height="24"
+                    data-feather="moon"
+                  ></i>
+                  <i
+                    class="block dark:hidden"
+                    width="24"
+                    height="24"
+                    data-feather="sun"
+                  ></i>
                 </button>
 
                 <div class="dropdown-content mt-3 w-36">
                   <ul class="dropdown-list">
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="light">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="light"
+                      >
                         <i width="16" height="16" data-feather="sun"></i>
                         <span>Light</span>
                       </button>
                     </li>
 
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="dark">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="dark"
+                      >
                         <i width="16" height="16" data-feather="moon"></i>
                         <span>Dark</span>
                       </button>
                     </li>
 
                     <li class="dropdown-list-item">
-                      <button type="button" class="dropdown-btn" data-theme-mode="system">
+                      <button
+                        type="button"
+                        class="dropdown-btn"
+                        data-theme-mode="system"
+                      >
                         <i width="16" height="16" data-feather="monitor"></i>
                         <span>System</span>
                       </button>
@@ -592,10 +721,16 @@
                   </button>
                 </div>
 
-                <div class="dropdown-content mt-3 w-[17.5rem] divide-y dark:divide-slate-700 sm:w-80">
+                <div
+                  class="dropdown-content mt-3 w-[17.5rem] divide-y dark:divide-slate-700 sm:w-80"
+                >
                   <div class="flex items-center justify-between px-4 py-4">
-                    <h6 class="text-slate-800 dark:text-slate-300">Notifications</h6>
-                    <button class="text-xs font-medium text-slate-600 hover:text-primary-500 dark:text-slate-300">
+                    <h6 class="text-slate-800 dark:text-slate-300">
+                      Notifications
+                    </h6>
+                    <button
+                      class="text-xs font-medium text-slate-600 hover:text-primary-500 dark:text-slate-300"
+                    >
                       Clear All
                     </button>
                   </div>
@@ -608,14 +743,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-blue-100 text-blue-500"
                         >
-                          <i data-feather="alert-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="alert-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">New order received</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been placed</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            New order received
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been placed
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>2 min ago</span>
                           </p>
                         </div>
@@ -627,14 +776,26 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-yellow-100 text-yellow-500"
                         >
-                          <i data-feather="alert-triangle" width="20" height="20"></i>
+                          <i
+                            data-feather="alert-triangle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
                           <h6 class="text-sm font-normal">High CPU usage</h6>
-                          <p class="text-xs text-slate-400">CPU usage is at 92%</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <p class="text-xs text-slate-400">
+                            CPU usage is at 92%
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>5 min ago</span>
                           </p>
                         </div>
@@ -646,14 +807,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-500"
                         >
-                          <i data-feather="check-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="check-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Your order has been shipped</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been shipped</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Your order has been shipped
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been shipped
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>10 min ago</span>
                           </p>
                         </div>
@@ -669,10 +844,20 @@
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Something went wrong</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been placed</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Something went wrong
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been placed
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>1 hour ago</span>
                           </p>
                         </div>
@@ -684,14 +869,28 @@
                         <div
                           class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-500"
                         >
-                          <i data-feather="check-circle" width="20" height="20"></i>
+                          <i
+                            data-feather="check-circle"
+                            width="20"
+                            height="20"
+                          ></i>
                         </div>
 
                         <div>
-                          <h6 class="text-sm font-normal">Your order has been shipped</h6>
-                          <p class="text-xs text-slate-400">Order #1234 has been shipped</p>
-                          <p class="mt-1 flex items-center gap-1 text-xs text-slate-400">
-                            <i data-feather="clock" width="1em" height="1em"></i>
+                          <h6 class="text-sm font-normal">
+                            Your order has been shipped
+                          </h6>
+                          <p class="text-xs text-slate-400">
+                            Order #1234 has been shipped
+                          </p>
+                          <p
+                            class="mt-1 flex items-center gap-1 text-xs text-slate-400"
+                          >
+                            <i
+                              data-feather="clock"
+                              width="1em"
+                              height="1em"
+                            ></i>
                             <span>10 min ago</span>
                           </p>
                         </div>
@@ -700,9 +899,16 @@
                   </div>
 
                   <div class="px-4 py-2">
-                    <button class="btn btn-primary-plain btn-sm w-full" type="button">
+                    <button
+                      class="btn btn-primary-plain btn-sm w-full"
+                      type="button"
+                    >
                       <span>View More</span>
-                      <i data-feather="arrow-right" width="1rem" height="1rem"></i>
+                      <i
+                        data-feather="arrow-right"
+                        width="1rem"
+                        height="1rem"
+                      ></i>
                     </button>
                   </div>
                 </div>
@@ -712,7 +918,10 @@
               <!-- Profile Dropdown Starts -->
               <div class="dropdown" data-strategy="absolute">
                 <div class="dropdown-toggle">
-                  <button class="group relative flex items-center gap-x-1.5" type="button">
+                  <button
+                    class="group relative flex items-center gap-x-1.5"
+                    type="button"
+                  >
                     <div class="avatar avatar-circle">
                       <img
                         class="avatar-img group-focus-within:ring group-focus-within:ring-primary-500"
@@ -727,7 +936,11 @@
                       >
                         John Doe
                       </span>
-                      <span class="inline-block text-left text-xs text-slate-400"> Admin </span>
+                      <span
+                        class="inline-block text-left text-xs text-slate-400"
+                      >
+                        Admin
+                      </span>
                     </div>
                   </button>
                 </div>
@@ -765,9 +978,11 @@
         <!-- Page Content Starts -->
         <div class="content">
           <!-- Main Content Starts -->
-          <main class="container flex-grow p-4 sm:p-6">
+          <main class="flex-grow p-4 sm:p-6">
             <!-- Page Title Starts -->
-            <div class="mb-6 flex flex-col justify-between gap-y-1 sm:flex-row sm:gap-y-0">
+            <div
+              class="mb-6 flex flex-col justify-between gap-y-1 sm:flex-row sm:gap-y-0"
+            >
               <h5>Form Layout</h5>
 
               <ol class="breadcrumb">
@@ -803,7 +1018,12 @@
                       <div class="flex flex-col gap-4">
                         <!-- Form Row: Full name -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-basic-full-name"> Full name </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-basic-full-name"
+                          >
+                            Full name
+                          </label>
                           <input
                             class="input"
                             id="form-basic-full-name"
@@ -814,7 +1034,12 @@
                         </div>
                         <!-- Form Row: Company -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-basic-company"> Company </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-basic-company"
+                          >
+                            Company
+                          </label>
                           <input
                             class="input"
                             id="form-basic-company"
@@ -825,17 +1050,44 @@
                         </div>
                         <!-- Form Row: Email -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-basic-email"> Email </label>
-                          <input class="input" id="form-basic-email" name="email" type="text" placeholder="Email" />
+                          <label
+                            class="label label-required mb-1"
+                            for="form-basic-email"
+                          >
+                            Email
+                          </label>
+                          <input
+                            class="input"
+                            id="form-basic-email"
+                            name="email"
+                            type="text"
+                            placeholder="Email"
+                          />
                         </div>
                         <!-- Form Row: Phone -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-basic-phone"> Phone </label>
-                          <input class="input" id="form-basic-phone" name="phone" type="text" placeholder="Phone" />
+                          <label
+                            class="label label-required mb-1"
+                            for="form-basic-phone"
+                          >
+                            Phone
+                          </label>
+                          <input
+                            class="input"
+                            id="form-basic-phone"
+                            name="phone"
+                            type="text"
+                            placeholder="Phone"
+                          />
                         </div>
                         <!-- Form Row: Message -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-basic-message"> Message </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-basic-message"
+                          >
+                            Message
+                          </label>
                           <textarea
                             class="textarea"
                             name="message"
@@ -846,7 +1098,12 @@
                         <!-- Form Row: TOS -->
                         <div class="w-full">
                           <div class="flex items-center gap-1.5">
-                            <input class="checkbox" type="checkbox" name="tos" id="form-basic-tos" />
+                            <input
+                              class="checkbox"
+                              type="checkbox"
+                              name="tos"
+                              id="form-basic-tos"
+                            />
                             <label class="label" for="form-basic-tos">
                               I agree with the
                               <a
@@ -862,7 +1119,9 @@
                       </div>
                       <!-- Form Footer -->
                       <div class="mt-6 flex w-full items-center justify-end">
-                        <button class="btn btn-primary" type="submit">Submit</button>
+                        <button class="btn btn-primary" type="submit">
+                          Submit
+                        </button>
                       </div>
                     </form>
                   </div>
@@ -887,10 +1146,19 @@
                       <div class="flex flex-col gap-4">
                         <!-- Form Row: Full name -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-icon-full-name"> Full name </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-icon-full-name"
+                          >
+                            Full name
+                          </label>
                           <div class="input-group">
                             <span class="input-group-text">
-                              <i width="1rem" height="1rem" data-feather="user"></i>
+                              <i
+                                width="1rem"
+                                height="1rem"
+                                data-feather="user"
+                              ></i>
                             </span>
                             <input
                               class="input"
@@ -903,10 +1171,19 @@
                         </div>
                         <!-- Form Row: Company -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-icon-company"> Company </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-icon-company"
+                          >
+                            Company
+                          </label>
                           <div class="input-group">
                             <span class="input-group-text">
-                              <i width="1rem" height="1rem" data-feather="map-pin"></i>
+                              <i
+                                width="1rem"
+                                height="1rem"
+                                data-feather="map-pin"
+                              ></i>
                             </span>
                             <input
                               class="input"
@@ -919,10 +1196,19 @@
                         </div>
                         <!-- Form Row: Email -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-icon-email"> Email </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-icon-email"
+                          >
+                            Email
+                          </label>
                           <div class="input-group">
                             <span class="input-group-text">
-                              <i width="1rem" height="1rem" data-feather="mail"></i>
+                              <i
+                                width="1rem"
+                                height="1rem"
+                                data-feather="mail"
+                              ></i>
                             </span>
                             <input
                               class="input"
@@ -935,10 +1221,19 @@
                         </div>
                         <!-- Form Row: Phone -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-icon-phone"> Phone </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-icon-phone"
+                          >
+                            Phone
+                          </label>
                           <div class="input-group">
                             <span class="input-group-text">
-                              <i width="1rem" height="1rem" data-feather="phone"></i>
+                              <i
+                                width="1rem"
+                                height="1rem"
+                                data-feather="phone"
+                              ></i>
                             </span>
                             <input
                               class="input"
@@ -951,13 +1246,28 @@
                         </div>
                         <!-- Form Row: Resume -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-icon-resume"> Resume </label>
-                          <input class="input" id="form-with-icon-resume" name="resume" type="file" />
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-icon-resume"
+                          >
+                            Resume
+                          </label>
+                          <input
+                            class="input"
+                            id="form-with-icon-resume"
+                            name="resume"
+                            type="file"
+                          />
                         </div>
                         <!-- Form Row: TOS -->
                         <div class="w-full">
                           <div class="flex items-center gap-1.5">
-                            <input class="checkbox" type="checkbox" name="tos" id="form-basic-tos" />
+                            <input
+                              class="checkbox"
+                              type="checkbox"
+                              name="tos"
+                              id="form-basic-tos"
+                            />
                             <label class="label" for="form-basic-tos">
                               I agree with the
                               <a
@@ -973,7 +1283,9 @@
                       </div>
                       <!-- Form Footer -->
                       <div class="mt-6 flex w-full items-center justify-end">
-                        <button class="btn btn-primary" type="submit">Submit</button>
+                        <button class="btn btn-primary" type="submit">
+                          Submit
+                        </button>
                       </div>
                     </form>
                   </div>
@@ -1006,7 +1318,9 @@
                                 height="2rem"
                                 data-feather="image"
                               ></i>
-                              <p class="text-xs text-slate-600 dark:text-slate-300 sm:text-sm">
+                              <p
+                                class="text-xs text-slate-600 dark:text-slate-300 sm:text-sm"
+                              >
                                 Choose thumbnails or drag & drop here.
                               </p>
                             </div>
@@ -1018,7 +1332,12 @@
                         </div>
                         <!-- Form Row: Post title -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-dropzone-title"> Post title </label>
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-dropzone-title"
+                          >
+                            Post title
+                          </label>
                           <input
                             class="input"
                             id="form-with-dropzone-title"
@@ -1029,10 +1348,17 @@
                         </div>
                         <!-- Form Row: Post category -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-dropzone-category">
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-dropzone-category"
+                          >
                             Post category
                           </label>
-                          <select class="tom-select" name="category" id="form-with-dropzone-category">
+                          <select
+                            class="tom-select"
+                            name="category"
+                            id="form-with-dropzone-category"
+                          >
                             <option value="">Select category</option>
                             <option value="entertainment">Entertainment</option>
                             <option value="skills">Skills development</option>
@@ -1043,7 +1369,10 @@
                         </div>
                         <!-- Form Row: Post Content -->
                         <div class="w-full">
-                          <label class="label label-required mb-1" for="form-with-dropzone-content">
+                          <label
+                            class="label label-required mb-1"
+                            for="form-with-dropzone-content"
+                          >
                             Post content
                           </label>
                           <textarea
@@ -1056,7 +1385,9 @@
                       </div>
                       <!-- Form Footer -->
                       <div class="mt-6 flex w-full items-center justify-end">
-                        <button class="btn btn-primary" type="submit">Submit</button>
+                        <button class="btn btn-primary" type="submit">
+                          Submit
+                        </button>
                       </div>
                     </form>
                   </div>
@@ -1080,9 +1411,16 @@
                       <!-- Form Body -->
                       <div class="flex flex-col gap-4">
                         <!-- Form Row: Full name -->
-                        <div class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2">
+                        <div
+                          class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2"
+                        >
                           <div class="w-full md:w-1/4">
-                            <label class="label label-required" for="form-horizontal-full-name"> Full name </label>
+                            <label
+                              class="label label-required"
+                              for="form-horizontal-full-name"
+                            >
+                              Full name
+                            </label>
                           </div>
                           <div class="w-full md:w-3/4">
                             <input
@@ -1095,9 +1433,16 @@
                           </div>
                         </div>
                         <!-- Form Row: Company -->
-                        <div class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2">
+                        <div
+                          class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2"
+                        >
                           <div class="w-full md:w-1/4">
-                            <label class="label label-required" for="form-horizontal-company"> Company </label>
+                            <label
+                              class="label label-required"
+                              for="form-horizontal-company"
+                            >
+                              Company
+                            </label>
                           </div>
                           <div class="w-full md:w-3/4">
                             <input
@@ -1110,9 +1455,16 @@
                           </div>
                         </div>
                         <!-- Form Row: Email -->
-                        <div class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2">
+                        <div
+                          class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2"
+                        >
                           <div class="w-full md:w-1/4">
-                            <label class="label label-required" for="form-horizontal-email"> Email </label>
+                            <label
+                              class="label label-required"
+                              for="form-horizontal-email"
+                            >
+                              Email
+                            </label>
                           </div>
                           <div class="w-full md:w-3/4">
                             <input
@@ -1125,9 +1477,16 @@
                           </div>
                         </div>
                         <!-- Form Row: Phone -->
-                        <div class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2">
+                        <div
+                          class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2"
+                        >
                           <div class="w-full md:w-1/4">
-                            <label class="label label-required" for="form-horizontal-phone"> Phone </label>
+                            <label
+                              class="label label-required"
+                              for="form-horizontal-phone"
+                            >
+                              Phone
+                            </label>
                           </div>
                           <div class="w-full md:w-3/4">
                             <input
@@ -1140,9 +1499,16 @@
                           </div>
                         </div>
                         <!-- Form Row: Message -->
-                        <div class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2">
+                        <div
+                          class="flex w-full flex-col items-center gap-1 md:flex-row md:gap-2"
+                        >
                           <div class="w-full self-start md:w-1/4">
-                            <label class="label label-required mt-2" for="form-horizontal-message"> Message </label>
+                            <label
+                              class="label label-required mt-2"
+                              for="form-horizontal-message"
+                            >
+                              Message
+                            </label>
                           </div>
                           <div class="w-full md:w-3/4">
                             <textarea
@@ -1156,7 +1522,9 @@
                       </div>
                       <!-- Form Footer -->
                       <div class="mt-6 flex w-full items-center justify-end">
-                        <button class="btn btn-primary" type="submit">Submit</button>
+                        <button class="btn btn-primary" type="submit">
+                          Submit
+                        </button>
                       </div>
                     </form>
                   </div>
@@ -1169,7 +1537,9 @@
                 <div class="card-body">
                   <h4 class="card-title">Form With Multiple Column</h4>
 
-                  <p class="card-subtitle">Example of form with multiple column.</p>
+                  <p class="card-subtitle">
+                    Example of form with multiple column.
+                  </p>
 
                   <div class="code-viewer mt-4">
                     <div class="code-viewer-content overflow-auto">
@@ -1181,10 +1551,15 @@
                         <!-- Form Body -->
                         <div class="flex flex-col gap-4">
                           <!-- Form Row: One -->
-                          <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                          <div
+                            class="flex w-full flex-col items-center gap-4 md:flex-row"
+                          >
                             <!-- Form Column: Username -->
                             <div class="w-full md:w-1/2">
-                              <label class="label label-required mb-1" for="form-with-multiple-column-username">
+                              <label
+                                class="label label-required mb-1"
+                                for="form-with-multiple-column-username"
+                              >
                                 Username
                               </label>
                               <input
@@ -1197,7 +1572,10 @@
                             </div>
                             <!-- Form Column: Email -->
                             <div class="w-full md:w-1/2">
-                              <label class="label label-required mb-1" for="form-with-multiple-column-email">
+                              <label
+                                class="label label-required mb-1"
+                                for="form-with-multiple-column-email"
+                              >
                                 Email
                               </label>
                               <input
@@ -1210,10 +1588,15 @@
                             </div>
                           </div>
                           <!-- Form Row: Two -->
-                          <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                          <div
+                            class="flex w-full flex-col items-center gap-4 md:flex-row"
+                          >
                             <!-- Form Column: Password -->
                             <div class="w-full md:w-1/2">
-                              <label class="label label-required mb-1" for="form-with-multiple-column-password">
+                              <label
+                                class="label label-required mb-1"
+                                for="form-with-multiple-column-password"
+                              >
                                 Password
                               </label>
                               <div class="input-group">
@@ -1225,13 +1608,20 @@
                                   placeholder="Password"
                                 />
                                 <span class="input-group-text">
-                                  <i width="1rem" height="1rem" data-feather="lock"></i>
+                                  <i
+                                    width="1rem"
+                                    height="1rem"
+                                    data-feather="lock"
+                                  ></i>
                                 </span>
                               </div>
                             </div>
                             <!-- Form Column: Confirm Password -->
                             <div class="w-full md:w-1/2">
-                              <label class="label label-required mb-1" for="form-with-multiple-column-confirm-password">
+                              <label
+                                class="label label-required mb-1"
+                                for="form-with-multiple-column-confirm-password"
+                              >
                                 Confirm Password
                               </label>
                               <div class="input-group">
@@ -1243,16 +1633,26 @@
                                   placeholder="Confirm Password"
                                 />
                                 <span class="input-group-text">
-                                  <i width="1rem" height="1rem" data-feather="lock"></i>
+                                  <i
+                                    width="1rem"
+                                    height="1rem"
+                                    data-feather="lock"
+                                  ></i>
                                 </span>
                               </div>
                             </div>
                           </div>
                         </div>
                         <!-- Form Footer -->
-                        <div class="mt-6 flex w-full items-center justify-end gap-2">
-                          <button class="btn btn-soft-secondary" type="button">Cancel</button>
-                          <button class="btn btn-primary" type="submit">Submit</button>
+                        <div
+                          class="mt-6 flex w-full items-center justify-end gap-2"
+                        >
+                          <button class="btn btn-soft-secondary" type="button">
+                            Cancel
+                          </button>
+                          <button class="btn btn-primary" type="submit">
+                            Submit
+                          </button>
                         </div>
                       </form>
                     </div>
@@ -1270,36 +1670,62 @@
 
                   <div class="code-viewer mt-4">
                     <div class="code-viewer-content overflow-visible">
-                      <div class="min-w-[26rem] max-w-full rounded-primary bg-white shadow dark:bg-slate-800">
+                      <div
+                        class="min-w-[26rem] max-w-full rounded-primary bg-white shadow dark:bg-slate-800"
+                      >
                         <div class="tabs">
                           <ul class="tabs-list">
                             <li class="tabs-item">
-                              <button class="tabs-btn active" data-panel-id="#tabs-panel-personal-info" type="button">
+                              <button
+                                class="tabs-btn active"
+                                data-panel-id="#tabs-panel-personal-info"
+                                type="button"
+                              >
                                 Personal Info
                               </button>
                             </li>
                             <li class="tabs-item">
-                              <button class="tabs-btn" data-panel-id="#tabs-panel-account-info" type="button">
+                              <button
+                                class="tabs-btn"
+                                data-panel-id="#tabs-panel-account-info"
+                                type="button"
+                              >
                                 Account Info
                               </button>
                             </li>
                             <li class="tabs-item">
-                              <button class="tabs-btn" data-panel-id="#tabs-panel-social-info" type="button">
+                              <button
+                                class="tabs-btn"
+                                data-panel-id="#tabs-panel-social-info"
+                                type="button"
+                              >
                                 Social Info
                               </button>
                             </li>
                           </ul>
 
                           <div class="tabs-content">
-                            <div id="tabs-panel-personal-info" class="tabs-panel active">
-                              <form id="form-personal-info" class="max-w-full p-4" action="#">
+                            <div
+                              id="tabs-panel-personal-info"
+                              class="tabs-panel active"
+                            >
+                              <form
+                                id="form-personal-info"
+                                class="max-w-full p-4"
+                                action="#"
+                              >
                                 <!-- Form Body -->
                                 <div class="flex flex-col gap-4">
                                   <!-- Form Row: One -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: First name -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-personal-info-first-name">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-personal-info-first-name"
+                                      >
                                         First name
                                       </label>
                                       <input
@@ -1312,7 +1738,10 @@
                                     </div>
                                     <!-- Form Column: Last name -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-personal-info-last-name">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-personal-info-last-name"
+                                      >
                                         Last name
                                       </label>
                                       <input
@@ -1325,13 +1754,22 @@
                                     </div>
                                   </div>
                                   <!-- Form Row: Two -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: Country -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-personal-info-country">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-personal-info-country"
+                                      >
                                         Country
                                       </label>
-                                      <select class="tom-select" name="country" id="form-personal-info-country">
+                                      <select
+                                        class="tom-select"
+                                        name="country"
+                                        id="form-personal-info-country"
+                                      >
                                         <option value="">Select Country</option>
                                         <option value="BD">Bangladesh</option>
                                         <option value="IN">India</option>
@@ -1340,7 +1778,10 @@
                                     </div>
                                     <!-- Form Column: Language -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-personal-info-country">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-personal-info-country"
+                                      >
                                         Language
                                       </label>
                                       <select
@@ -1349,30 +1790,55 @@
                                         multiple
                                         id="form-personal-info-language"
                                       >
-                                        <option value="">Select Language</option>
+                                        <option value="">
+                                          Select Language
+                                        </option>
                                         <option value="BN">Bangla</option>
                                         <option value="EN">English</option>
-                                        <option value="EN-UK">English (UK)</option>
+                                        <option value="EN-UK">
+                                          English (UK)
+                                        </option>
                                       </select>
                                     </div>
                                   </div>
                                 </div>
                                 <!-- Form Footer -->
-                                <div class="mt-6 flex w-full items-center justify-end gap-2">
-                                  <button class="btn btn-soft-secondary" type="button">Cancel</button>
-                                  <button class="btn btn-primary" type="submit">Submit</button>
+                                <div
+                                  class="mt-6 flex w-full items-center justify-end gap-2"
+                                >
+                                  <button
+                                    class="btn btn-soft-secondary"
+                                    type="button"
+                                  >
+                                    Cancel
+                                  </button>
+                                  <button class="btn btn-primary" type="submit">
+                                    Submit
+                                  </button>
                                 </div>
                               </form>
                             </div>
-                            <div id="tabs-panel-account-info" class="tabs-panel">
-                              <form id="form-account-info" class="max-w-full p-4" action="#">
+                            <div
+                              id="tabs-panel-account-info"
+                              class="tabs-panel"
+                            >
+                              <form
+                                id="form-account-info"
+                                class="max-w-full p-4"
+                                action="#"
+                              >
                                 <!-- Form Body -->
                                 <div class="flex flex-col gap-4">
                                   <!-- Form Row: One -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: Username -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-account-info-username">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-account-info-username"
+                                      >
                                         Username
                                       </label>
                                       <input
@@ -1385,7 +1851,10 @@
                                     </div>
                                     <!-- Form Column: Email -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-account-info-email">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-account-info-email"
+                                      >
                                         Email
                                       </label>
                                       <input
@@ -1398,10 +1867,15 @@
                                     </div>
                                   </div>
                                   <!-- Form Row: Two -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: Password -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label label-required mb-1" for="form-account-info-password">
+                                      <label
+                                        class="label label-required mb-1"
+                                        for="form-account-info-password"
+                                      >
                                         Password
                                       </label>
                                       <div class="input-group">
@@ -1413,13 +1887,20 @@
                                           placeholder="Password"
                                         />
                                         <span class="input-group-text">
-                                          <i width="1rem" height="1rem" data-feather="lock"></i>
+                                          <i
+                                            width="1rem"
+                                            height="1rem"
+                                            data-feather="lock"
+                                          ></i>
                                         </span>
                                       </div>
                                     </div>
                                     <!-- Form Column: Confirm Password -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label mb-1" for="form-account-info-confirm-password">
+                                      <label
+                                        class="label mb-1"
+                                        for="form-account-info-confirm-password"
+                                      >
                                         Confirm Password
                                       </label>
                                       <div class="input-group">
@@ -1431,28 +1912,52 @@
                                           placeholder="Confirm Password"
                                         />
                                         <span class="input-group-text">
-                                          <i width="1rem" height="1rem" data-feather="lock"></i>
+                                          <i
+                                            width="1rem"
+                                            height="1rem"
+                                            data-feather="lock"
+                                          ></i>
                                         </span>
                                       </div>
                                     </div>
                                   </div>
                                 </div>
                                 <!-- Form Footer -->
-                                <div class="mt-6 flex w-full items-center justify-end gap-2">
-                                  <button class="btn btn-soft-secondary" type="button">Cancel</button>
-                                  <button class="btn btn-primary" type="submit">Submit</button>
+                                <div
+                                  class="mt-6 flex w-full items-center justify-end gap-2"
+                                >
+                                  <button
+                                    class="btn btn-soft-secondary"
+                                    type="button"
+                                  >
+                                    Cancel
+                                  </button>
+                                  <button class="btn btn-primary" type="submit">
+                                    Submit
+                                  </button>
                                 </div>
                               </form>
                             </div>
                             <div id="tabs-panel-social-info" class="tabs-panel">
-                              <form id="form-social-info" class="max-w-full p-4" action="#">
+                              <form
+                                id="form-social-info"
+                                class="max-w-full p-4"
+                                action="#"
+                              >
                                 <!-- Form Body -->
                                 <div class="flex flex-col gap-4">
                                   <!-- Form Row: One -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: Twitter -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label mb-1" for="form-social-info-twitter"> Twitter </label>
+                                      <label
+                                        class="label mb-1"
+                                        for="form-social-info-twitter"
+                                      >
+                                        Twitter
+                                      </label>
                                       <input
                                         class="input"
                                         id="form-social-info-twitter"
@@ -1463,7 +1968,12 @@
                                     </div>
                                     <!-- Form Column: Facebook -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label mb-1" for="form-social-info-facebook"> Facebook </label>
+                                      <label
+                                        class="label mb-1"
+                                        for="form-social-info-facebook"
+                                      >
+                                        Facebook
+                                      </label>
                                       <input
                                         class="input"
                                         id="form-social-info-facebook"
@@ -1475,10 +1985,17 @@
                                   </div>
 
                                   <!-- Form Row: Two -->
-                                  <div class="flex w-full flex-col items-center gap-4 md:flex-row">
+                                  <div
+                                    class="flex w-full flex-col items-center gap-4 md:flex-row"
+                                  >
                                     <!-- Form Column: Instagram -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label mb-1" for="form-social-info-instagram"> Instagram </label>
+                                      <label
+                                        class="label mb-1"
+                                        for="form-social-info-instagram"
+                                      >
+                                        Instagram
+                                      </label>
                                       <input
                                         class="input"
                                         id="form-social-info-instagram"
@@ -1489,7 +2006,12 @@
                                     </div>
                                     <!-- Form Column: Linkedin -->
                                     <div class="w-full md:w-1/2">
-                                      <label class="label mb-1" for="form-social-info-linkedin"> Linkedin </label>
+                                      <label
+                                        class="label mb-1"
+                                        for="form-social-info-linkedin"
+                                      >
+                                        Linkedin
+                                      </label>
                                       <input
                                         class="input"
                                         id="form-social-info-linkedin"
@@ -1501,8 +2023,13 @@
                                   </div>
                                 </div>
                                 <!-- Form Footer -->
-                                <div class="mt-6 flex w-full items-center justify-end gap-2">
-                                  <button class="btn btn-soft-secondary" type="button">
+                                <div
+                                  class="mt-6 flex w-full items-center justify-end gap-2"
+                                >
+                                  <button
+                                    class="btn btn-soft-secondary"
+                                    type="button"
+                                  >
                                     <span>Cancel</span>
                                   </button>
                                   <button class="btn btn-primary" type="submit">
@@ -1528,14 +2055,23 @@
           <footer class="footer">
             <p class="text-sm">
               Copyright © 2023
-              <a class="text-primary-500 hover:underline" href="index.html" target="_blank">
+              <a
+                class="text-primary-500 hover:underline"
+                href="index.html"
+                target="_blank"
+              >
                 Admin Toolkit
               </a>
             </p>
 
             <p class="flex items-center gap-1 text-sm">
               Hand-crafted &amp; Made with
-              <i class="text-danger-500" data-feather="heart" height="1em" width="1em"></i>
+              <i
+                class="text-danger-500"
+                data-feather="heart"
+                height="1em"
+                width="1em"
+              ></i>
             </p>
           </footer>
           <!-- Footer Ends -->
@@ -1573,8 +2109,7 @@
       </div>
       <!-- Search Modal Ends -->
     </div>
-    
   </body>
 
-<!-- Mirrored from www.getadmintoolkit.com/form-layout.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:41 GMT -->
+  <!-- Mirrored from www.getadmintoolkit.com/form-layout.html by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Feb 2026 07:01:41 GMT -->
 </html>
